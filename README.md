@@ -1,7 +1,7 @@
-# keeper24/tap
+# unweaver/tap
 
-Homebrew tap for [PomoGlass](https://github.com/keeper24/pomoglass), a Pomodoro timer for the macOS menu bar.
+Homebrew tap for [PomoGlass](https://github.com/unweaver/pomoglass), a Pomodoro timer for the macOS menu bar.
 
 ```sh
-brew install --cask keeper24/tap/pomoglass
+brew install --cask unweaver/tap/pomoglass
 ```

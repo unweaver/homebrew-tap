@@ -2,10 +2,10 @@ cask "pomoglass" do
   version "1.0.5"
   sha256 "ce31ea5c8f49cd8a5466ae9f982d24e18e4a95af474cb8a9097d09606290fa4e"
 
-  url "https://github.com/keeper24/pomoglass/releases/download/v#{version}/PomoGlass-#{version}.zip"
+  url "https://github.com/unweaver/pomoglass/releases/download/v#{version}/PomoGlass-#{version}.zip"
   name "PomoGlass"
   desc "Pomodoro timer for the menu bar, made of Liquid Glass"
-  homepage "https://github.com/keeper24/pomoglass"
+  homepage "https://github.com/unweaver/pomoglass"
 
   livecheck do
     url :url
